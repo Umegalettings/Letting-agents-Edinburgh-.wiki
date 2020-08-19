@@ -1,6 +1,8 @@
 Running a property letting business is a challenging task. Even if you have only one property to manage, there is a lot you should know about the [letting market](https://www.umega.co.uk/). When you have a life and another job, it’s never easy to handle everything. This is where Lettings Agent Edinburgh comes into the play. 
 Letting agents Edinburgh offers a fully-managed service that lets landlords forget about the rental property on a day to day basis. If you prefer a relaxed mind, you can also use a Lettings Agent Edinburgh to find and screen new tenants before taking over the everyday running of your property. 
 
+![](https://75h8flojbt-flywheel.netdna-ssl.com/wp-content/uploads/blog-pic73.jpg)
+
 <b>What Does a Lettings Agent Edinburgh Do?</b>
 
 Some would argue that there’s no need to letting agents, but a good lettings agent Edinburgh is worth their weight in gold. They can easily handle the tricky parts of managing a buy to let property, such as ensuring it meets health and safety legislation, screening tenants, preparing tenancy agreements, and more. Depending on your budget, there are various levels of service available. 
